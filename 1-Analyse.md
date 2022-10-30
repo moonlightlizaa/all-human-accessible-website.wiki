@@ -1,5 +1,7 @@
 # Analyse
 
+Het doel van deze leertaak is om mijn website van de vorige sprint nu toegankelijk te maken. Ik ga eerst mijn eigen website testen om te kijken wat er allemaal verbeterd moet worden, zodat ik wel weet waar ik moet beginnen. Daarna maak ik ook nog even een [lijst met taken](https://github.com/users/moonlightlizaa/projects/1) die ik moet bijhouden, zodat ik overzicht heb over wat ik nog moet doen.
+
 ## Lighthouse Audit
 
 Ik heb als eerste een Lighthouse test op [mijn website](https://moonlightlizaa.github.io/the-client-case/) gedaan. Hieronder is het resultaat te zien. 
