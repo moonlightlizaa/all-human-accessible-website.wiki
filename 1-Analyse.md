@@ -1,3 +1,7 @@
+# Feedback opdrachtgever
+
+Ik had tijdens de vorige sprint feedback gekregen van mijn opdrachtgever. Ze was heel blij met hoe de website eruit ziet. Maar zou graag willen dat de werkvormen klikbaar zijn en dat je ze ook kan filteren. Het was jammer dat de fonts niet te zien waren op de mobiel en tablet versie, maar ik ben erachter gekomen waarom dat gebeurde en de fonts zijn nu wel te zien. 
+
 # Analyse
 
 Het doel van deze leertaak is om mijn website van de vorige sprint nu toegankelijk te maken. Ik ga eerst mijn eigen website testen om te kijken wat er allemaal verbeterd moet worden, zodat ik wel weet waar ik moet beginnen. Daarna maak ik ook nog even een [lijst met taken](https://github.com/users/moonlightlizaa/projects/1) die ik moet bijhouden, zodat ik overzicht heb over wat ik nog moet doen.
