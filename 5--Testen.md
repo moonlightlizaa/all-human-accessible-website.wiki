@@ -1,1 +1,1 @@
-Coming Soon
+Ik heb mijn website bekeken op verschillende apparaten en mijn nieuwe menu voor de categorieën is nog niet responsive dus daar moet ik nog verder aan werken. 
